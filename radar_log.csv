@@ -44269,3 +44269,8 @@ time,event,symbol,mint,price,detail
 2026-11-29 11:32:30,BLACKLIST,XRPCOMMA,BsqZq7gw7DcoS6fcQ1Th2kgLFNzpKmBoGv4KwvyLpump,,HwPd3s4pM4rqHuqnWerzi9XTjaurAhSXfszoDge28ATC | liquidity pulled
 2026-11-29 11:32:30,DEAD,XRPCOMMA,BsqZq7gw7DcoS6fcQ1Th2kgLFNzpKmBoGv4KwvyLpump,,
 2026-11-29 11:33:39,BLACKLIST,Optimus,6dEDDvKSLXbePAE5fw2S1hUDvdQwDf2SbMApdXHZ8AoA,,89b8xKeT23XD37fnjSk5ZDSdQVc1dQbsUDfcxqZNtQVi | liquidity drained ($136K -> $0)
+2026-11-29 11:38:47,UPDATE,DUSTER,GuqwZm4HJzVfJpb4QebarNg689K7vvcuMwHTeYFq8khY,,score 50
+2026-11-29 11:39:03,NEW,CHUD,7L3B3MzkEcTm54YqUefLSfukk9S6ArPxvSz7ueF1pump,,score 70
+2026-11-29 11:41:18,UPDATE,Charm,EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j,,score 56
+2026-11-29 11:41:35,3X,凌龙,EvARxNbCpdqrtSCN1ojTnkfCoP9yzrytqoqbR2ppump,,
+2026-11-29 11:42:48,BREAKOUT,POD,EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod,,score 77
