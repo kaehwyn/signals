@@ -44772,3 +44772,8 @@ time,event,symbol,mint,price,detail
 2026-11-29 22:50:10,DEAD,MoonDoge,DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump,,liquidity_pulled Liquidity $22.7K → $2.0K.
 2026-11-29 22:50:10,BLACKLIST,MoonDoge,DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump,,6BLhy5GhzjTqnFLXvmKzuLiLcunQwYrXc7DhqXL7gwyU | liquidity pulled
 2026-11-29 22:50:10,DEAD,MoonDoge,DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump,,
+2026-11-29 22:55:23,BREAKOUT,P=NP,GwyxfscXrGdKgbPqfsSeZsEVuzkiazyAt2RB8Bu9cRS7,,score 68
+2026-11-29 22:55:25,UPDATE,pup,9CpKSjqL3dgfoZoiWKLo3cJZdAEHTHVL2m1XsSqxsbXd,,score 59
+2026-11-29 23:00:29,UPDATE,CIRG,D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p,,score 40
+2026-11-29 23:00:30,UPDATE,USAID,TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump,,score 70
+2026-11-29 23:01:29,UPDATE,PUMPMAN,7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump,,score 45
