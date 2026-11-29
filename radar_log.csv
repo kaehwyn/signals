@@ -44423,3 +44423,16 @@ time,event,symbol,mint,price,detail
 2026-11-29 14:13:46,2X,CIRG,D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p,,
 2026-11-29 14:14:17,UPDATE,CIRG,D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p,,score 70
 2026-11-29 14:14:42,UPDATE,NWO,fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump,,score 40
+2026-11-29 14:16:30,BLACKLIST,Joe,Fjzy1vFEauenHiyrpuFtvFTSzeoeKCyueGFRwvJ9pump,,FfzcKaVk43Kh6deCykWnmbSjjcm5PZqLHxLAuaRtrd2T | liquidity drained ($67.7K -> $1.4K)
+2026-11-29 14:24:41,UPDATE,Artcoin,HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump,,score 74
+2026-11-29 14:25:12,UPDATE,FNB2,B58eHZQSYadX8gpaSQnNr6qQCrUruqyFdbRzjpMkFBCq,,score 59
+2026-11-29 14:25:21,UPDATE,CIRG,D5cxcn2MWkVaaovhpMCN6P7Eb6zvAPQ9iFS7DvWPuT5p,,score 70
+2026-11-29 14:27:09,BLACKLIST,AMC,5PZaAnwmCuC6e4oxKriemqm4brs2nCHCWdvfqNsjderH,,FMQsM7uSi4QN8YMxxqEZwf3hKdNDrKofFNzGgNfLfbL8 | liquidity drained ($191K -> $0)
+2026-11-29 14:27:43,UPDATE,MEOWI,Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump,,score 60
+2026-11-29 14:27:45,UPDATE,MemeGuys,5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump,,score 51
+2026-11-29 14:30:23,UPDATE,P=NP,GwyxfscXrGdKgbPqfsSeZsEVuzkiazyAt2RB8Bu9cRS7,,score 72
+2026-11-29 14:32:13,BLACKLIST,RocketX,GrdeoVvRuEeKD4VKaRAuU3m8ZUitf8fJYYa8rsaAqPUq,,CVTjEcBcxEeayqbzx3HTAFiTUNe79pHvi86a8x6zj36X | liquidity drained ($193K -> $0)
+2026-11-29 14:33:44,BLACKLIST,STEADY,uBHqcJLnfrRTak3Qpva9d1KajXtUBaRwiGQEdVUN8y4,,9r9YD9iuKtmYnaS3p2kuMyPonNKH1LhphEwJ6zxfLERw | liquidity drained ($54.8K -> $0)
+2026-11-29 14:41:38,UPDATE,Fortnite2,Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw,,score 61
+2026-11-29 14:42:38,UPDATE,BITCOINU,ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump,,score 64
+2026-11-29 14:42:40,UPDATE,fortnite2,9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump,,score 49
