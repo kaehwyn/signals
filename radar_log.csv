@@ -46456,3 +46456,10 @@ time,event,symbol,mint,price,detail
 2026-12-01 03:15:24,UPDATE,RED,AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump,,score 63
 2026-12-01 03:17:03,BLACKLIST,Nailong,7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump,,EpHvAC1qh1ti1ewhoByzXm33YtxTEMBd6G6HtzrgWERu | liquidity drained
 2026-12-01 03:17:09,UPDATE,OHSHIT,Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump,,score 72
+2026-12-01 03:18:13,UPDATE,USOF,REHWorfuzN7BKU9mJg5nbtCgKFtZeg5kkyoSb1opump,,score 55
+2026-12-01 03:23:11,BLACKLIST,jack,87zYSsZFu5crAm8hA8Pbdemckrf4L5meBZYdXKYG73Zo,,HePfRpPYMmgNuHm9yyo3n271F2q2cATk7narwjckDxLJ | liquidity drained ($39.9K -> $9)
+2026-12-01 03:23:33,UPDATE,Echo,HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump,,score 67
+2026-12-01 03:23:35,BLACKLIST,Gtavin,EPW2FAfML9EXXgoHZksT5cqeXW6xiHoWeEzbTjo8bonk,,Gj8KPAaCzhEzvoCFeveXgEgEHkBaYpWi6S3n5XvCfeC7 | liquidity drained ($104K -> $0)
+2026-12-01 03:24:14,UPDATE,FUGGLER,FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa,,score 46
+2026-12-01 03:24:42,UPDATE,NOTHING,5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump,,score 51
+2026-12-01 03:26:18,UPDATE,MEOWI,Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump,,score 46
