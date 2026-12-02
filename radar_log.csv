@@ -49197,3 +49197,12 @@ time,event,symbol,mint,price,detail
 2026-12-02 13:16:14,INVALIDATED,BUTTHOLE,huHhXbnaDe8fq5YCoGjbr6DMnimx8KFpmKy2Q1RA8QJ,,authority_revived Mint/freeze authority or a risky token setting appeared after the alert.
 2026-12-02 13:18:28,UPDATE,Pineapple,EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump,,score 54
 2026-12-02 13:19:13,UPDATE,페페,ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump,,score 70
+2026-12-02 13:20:11,BLACKLIST,CULT,5coPs3fZo1uWMDvjfasQC5bNVGPfRUAioium9hA4eUxp,,2Z5ri3Bj32kF2LXP5oQLPFkcn5kmCy1XiqKjqXuZSRDp | liquidity drained ($19.1K -> $0)
+2026-12-02 13:20:14,UPDATE,charity,8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump,,score 78
+2026-12-02 13:20:28,BREAKOUT,SI,4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump,,score 70
+2026-12-02 13:21:32,UPDATE,Phil,Ba1sutp3oAne2EesRNzceSBRKvTca2u2wADPSL52pump,,score 67
+2026-12-02 13:22:40,BREAKOUT,ดุบ่,9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump,,score 95
+2026-12-02 13:22:43,BLACKLIST,Yoyo,EoRUUP6LbiydkTpnXweCDPpeVstqwAjiMAyKwkxm447u,,8sAtPupNp5ArTGL4divxYaFCm7bb7uENhBFyhpHfYFCQ | liquidity drained ($23.5K -> $20)
+2026-12-02 13:22:45,UPDATE,duh,4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump,,score 69
+2026-12-02 13:27:44,BLACKLIST,EVAA,HJSHBPfDLGJK5jgsaR38NPxqLesLypjqWqyTauu5Gnba,,CM7se36ci9GLx2XjEg1D9xrPrb9nLU3CRJkCcZovP7qi | liquidity drained
+2026-12-02 13:29:24,UPDATE,페페,ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump,,score 54
