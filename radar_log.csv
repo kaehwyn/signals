@@ -52014,3 +52014,11 @@ time,event,symbol,mint,price,detail
 2026-12-03 23:22:01,NEW,SC,BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK,,score 70
 2026-12-03 23:22:26,UPDATE,INO,7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg,,score 68
 2026-12-03 23:22:40,UPDATE,MEOWI,Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump,,score 52
+2026-12-03 23:23:19,BREAKOUT,FALQ,Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump,,score 78
+2026-12-03 23:26:07,BREAKOUT,OPCAT,AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump,,score 70
+2026-12-03 23:29:11,UPDATE,jobcat,BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump,,score 63
+2026-12-03 23:29:54,UPDATE,SADCAT,4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump,,score 42
+2026-12-03 23:30:55,UPDATE,Goonberg,DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump,,score 64
+2026-12-03 23:31:35,NEW,QCOIN,4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump,,score 70
+2026-12-03 23:31:44,NEW,HOPE,42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8,,score 87
+2026-12-03 23:32:03,INVALIDATED,SC,BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK,,authority_revived Mint/freeze authority or a risky token setting appeared after the alert.
