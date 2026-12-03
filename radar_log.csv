@@ -50001,3 +50001,17 @@ time,event,symbol,mint,price,detail
 2026-12-03 00:35:14,UPDATE,SPLPerp,FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp,,score 58
 2026-12-03 00:38:18,UPDATE,SANTA,6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump,,score 59
 2026-12-03 00:38:44,BLACKLIST,Omni,9zjZjCTeWHcamujsX1j4HGUVHytVUnaYTqP1tauNFncs,,73YqsiAxdnv3Gk5ZGWqXQ52BmT8Xrpky8oxmVEvkBjxH | liquidity drained ($19.6K -> $0)
+2026-12-03 00:41:10,INVALIDATED,PUMP,8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump,,dev_sold Dev wallet balance dropped 1.02% of supply.
+2026-12-03 00:41:10,BLACKLIST,PUMP,8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump,,7bSm6eFZ9qSjJHq7BvuGN99QPSLYfpUQkBq2ha3SRABi | dev sold after alert
+2026-12-03 00:41:19,UPDATE,boofet,72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump,,score 52
+2026-12-03 00:41:46,BLACKLIST,STONK,99gHL4gKYHQaGVPExfK6CmvL4BPcZJzMjd3nH4U5N8H,,7QiPJ5gA12ULSKSAkyseniV7zRAQjsKKm9CsqGMXbrYM | liquidity drained ($104K -> $0)
+2026-12-03 00:43:17,BLACKLIST,巴菲特,81vEyNeEHP3heZtpsDETiXVq5ZFSqtUNLyV8gwwccsd1,,8VhtM2RruP9AHtCk95TFuWodZZPoBSdNSk8JwLr7ErXP | liquidity drained ($92.9K -> $0)
+2026-12-03 00:44:18,BLACKLIST,AGI,ESDuP3oQ1QCZSTqnBCqBiZ7mrAhkEBhuDqrCjjjx1Ed8,,B1aU8ZFLVwaNvHSctKem1SXHwmxXoF3Gy9fDfvM9NHZH | liquidity drained ($14.2K -> $3.8K)
+2026-12-03 00:44:20,UPDATE,ดุบ่,9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump,,score 70
+2026-12-03 00:45:22,UPDATE,GOTF,KkWKbDLehfeEZsn9d5ufcyLqRWG8RfwbmJp6jo4pump,,score 57
+2026-12-03 00:45:49,BLACKLIST,KBS,AadTWUkm1MXWdgyA5Fy4HupV7DFCJG3yyCt6UT1bNJAM,,BctmyYcvR6f5aj2yTsU3L491t9dFQtDyBoAi4j4wAwPp | liquidity drained ($140K -> $0)
+2026-12-03 00:47:37,UPDATE,PQB,54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD,,score 74
+2026-12-03 00:47:42,UPDATE,Phil,Ba1sutp3oAne2EesRNzceSBRKvTca2u2wADPSL52pump,,score 60
+2026-12-03 00:47:55,UPDATE,BALUN,Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz,,score 64
+2026-12-03 00:48:23,BLACKLIST,OCAT,8UVBokEyVKTT3QazcXH4ws8TWXY62ziXAKqEzboQgEt9,,FqiCzKB2uyi6aYja3if9whbieFZNoWohVSVvvuAoimSj | liquidity drained ($39.3K -> $3)
+2026-12-03 00:48:52,BLACKLIST,?,92sVjxX2Rx3ZPoKtUc8oY7MgybVHss4qoqxsbPsnUw2G,,EE6hmErdvD5iXPodXFYns7dwk7dqatn5meQCc6B9PmUe | liquidity drained ($46.9K -> $9)
