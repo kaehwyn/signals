@@ -53499,3 +53499,20 @@ time,event,symbol,mint,price,detail
 2026-12-04 16:22:38,UPDATE,Muskrats,249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump,,score 54
 2026-12-04 16:23:08,UPDATE,WUDOLPH,AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump,,score 70
 2026-12-04 16:23:32,UPDATE,Swan,2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump,,score 67
+2026-12-04 16:24:14,UPDATE,AUDIOTWIN,H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump,,score 44
+2026-12-04 16:24:15,UPDATE,LLURKER,7JmbhrFmRqhojGEZSRtv43uuXsszCuwYBPErCJd3pump,,score 59
+2026-12-04 16:24:24,INVALIDATED,SQI,9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump,,dev_sold Dev wallet balance dropped 3.36% of supply.
+2026-12-04 16:24:24,BLACKLIST,SQI,9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump,,5ajxRUwJV3ATJSXjQ43xjyqiZekUwovBfz5upx426KKW | dev sold after alert
+2026-12-04 16:25:15,NEW,SATOSHI,vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz,,score 70
+2026-12-04 16:26:49,UPDATE,Swan,2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump,,score 69
+2026-12-04 16:27:12,UPDATE,Crime,883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump,,score 70
+2026-12-04 16:28:27,UPDATE,SUZY,2qvMaVaXvpweWUbX99jbUD1BN7g2pUyhq8NN73s6pump,,score 70
+2026-12-04 16:28:34,DEAD,Crime,883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump,,liquidity_pulled Liquidity $27.5K → $1.5K.
+2026-12-04 16:28:34,BLACKLIST,Crime,883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump,,GVQgZsHmLfzMUANhjXTsagDEHHtgzufhsCdATmntNHsw | liquidity pulled
+2026-12-04 16:28:34,DEAD,Crime,883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump,,
+2026-12-04 16:28:38,BLACKLIST,Optimus,7P4HBFesCedy48gX2ZF9inqUYwDGmYsoFryFZwQJ32Gf,,G3koF2spZRgKu8dFL9fq5HVAgy6SL3SpqD1A63jukwnZ | liquidity drained ($118K -> $0)
+2026-12-04 16:29:14,UPDATE,Suzy,A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump,,score 43
+2026-12-04 16:29:17,UPDATE,PUFF,J4dQnMY9ng43NvYovVAQBEEmMAyg9NtT8jNFoj3zVKrG,,score 70
+2026-12-04 16:31:06,BREAKOUT,Seg,9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump,,score 70
+2026-12-04 16:31:15,UPDATE,OMEGALUL,3EgUTXCDNWXLsXLUMVAm2Prcny3jUvEHFJYmWLS5pump,,score 59
+2026-12-04 16:33:16,BREAKOUT,Suzy,7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump,,score 70
